@@ -164,8 +164,8 @@
             "Create",
             "Update"
           ],
-          "MappingMode": "Complex",
-          "Value": "\"\\\"S\\\" + Person.ExternalId\"",
+          "MappingMode": "Field",
+          "Value": "\"Person.ExternalId\"",
           "UsedInNotifications": false,
           "StoreInAccountData": false
         }
