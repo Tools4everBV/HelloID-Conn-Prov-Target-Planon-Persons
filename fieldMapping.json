@@ -131,7 +131,7 @@
             "Update"
           ],
           "MappingMode": "Complex",
-          "Value": "\"function getSamAccountName() {\\r\\n    let samAccountName = '';\\r\\n\\r\\n    if (typeof Person.Accounts._ecafaa1586df4b0ab432602db477b376.userPrincipalName !== 'undefined' && Person.Accounts._ecafaa1586df4b0ab432602db477b376.userPrincipalName) {\\r\\n        samAccountName = Person.Accounts._ecafaa1586df4b0ab432602db477b376.userPrincipalName;\\r\\n    }\\r\\n\\r\\n    return samAccountName;\\r\\n}\\r\\n\\r\\ngetSamAccountName()\"",
+          "Value": "\"function getSamAccountName() {\\r\\n    let samAccountName = '';\\r\\n\\r\\n    if (typeof Person.Accounts.MicrosoftActiveDirectory.sAMAccountName !== 'undefined' && Person.Accounts.MicrosoftActiveDirectory.sAMAccountName) {\\r\\n        samAccountName = Person.Accounts.MicrosoftActiveDirectory.sAMAccountName;\\r\\n    }\\r\\n\\r\\n    return samAccountName;\\r\\n}\\r\\n\\r\\ngetSamAccountName()\"",
           "UsedInNotifications": false,
           "StoreInAccountData": false
         }
@@ -164,8 +164,8 @@
             "Create",
             "Update"
           ],
-          "MappingMode": "Complex",
-          "Value": "\"\\\"S\\\" + Person.ExternalId\"",
+          "MappingMode": "Field",
+          "Value": "\"Person.ExternalId\"",
           "UsedInNotifications": false,
           "StoreInAccountData": false
         }
@@ -182,7 +182,7 @@
             "Update"
           ],
           "MappingMode": "Complex",
-          "Value": "\"function getEmail() {\\n    let mail = '';\\n\\n    if (typeof Person.Accounts._ecafaa1586df4b0ab432602db477b376.mailNickname !== 'undefined' && Person.Accounts._ecafaa1586df4b0ab432602db477b376.mailNickname) {\\n        mail = Person.Accounts._ecafaa1586df4b0ab432602db477b376.mailNickname + \\\"@siza.nl\\\";\\n    }\\n\\n    return mail;\\n}\\n\\ngetEmail();\"",
+          "Value": "\"function getEmail() {\\n    let mail = '';\\n\\n    if (typeof Person.Accounts.MicrosoftActiveDirectory.mail !== 'undefined' && Person.Accounts.MicrosoftActiveDirectory.mail) {\\n        mail = Person.Accounts.MicrosoftActiveDirectory.mail;\\n    }\\n\\n    return mail;\\n}\\n\\ngetEmail();\"",
           "UsedInNotifications": false,
           "StoreInAccountData": false
         }

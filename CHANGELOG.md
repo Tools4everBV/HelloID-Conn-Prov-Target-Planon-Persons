@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [1.2.3] - 31-12-2026
+
+- Fixed the fields `Email` and `FacilityNetUsername` in the field mapping: they used the ID of a system in another HelloID environment, and `Email` a fixed mail domain. They use `MicrosoftActiveDirectory` again, as in version 1.1.0
+- Fixed the field `Code` in the field mapping: it had a fixed `S` in front of the external ID, so the correlation in the README could not find the person
+
 ## [1.2.2] - 16-04-2026
 
 - Updated readme
